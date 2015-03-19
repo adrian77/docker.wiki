@@ -1,4 +1,2 @@
-# Purpose
-# Roadmap
-# How to
-# Works & not works
+## How to
+## Works & not works
